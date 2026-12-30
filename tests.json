@@ -1,0 +1,13 @@
+{
+  "about": "Protects the repaired notes app from storage to screen.",
+  "suites": [
+    {
+      "name": "Project check",
+      "checks": "Notes, imports, exports, the web server and browser state.",
+      "run": "./scripts/check.sh"
+    }
+  ],
+  "gaps": [
+    "The separate check in a real Chrome browser is not part of this log."
+  ]
+}
