@@ -1,6 +1,6 @@
 # Changelog
 
-This file records notable changes to Bootwitch Doctor and Field Notes, the app it repairs.
+This file records notable changes to Multi-Agent Repo Repair (formerly Bootwitch Doctor) and Field Notes, the app it repairs.
 
 The deliberately broken starting point is kept at the git tag `field-notes-broken-baseline`.
 

@@ -1,4 +1,6 @@
-# Bootwitch Doctor
+# Multi-Agent Repo Repair
+
+Also known as **Bootwitch Doctor**.
 
 > **A multi-agent architecture repair experiment**
 
@@ -170,7 +172,7 @@ after story is in [`docs/REPAIR_JOURNEY.md`](docs/REPAIR_JOURNEY.md).
 ## Reusable outcome: Bootwitch AGENTS
 
 The repair produced more than a working application. I turned the coordination
-method into [Bootwitch AGENTS](https://github.com/naomijnguyen/bootwitch-agents),
+method into [Agent Coordination Toolkit](https://github.com/naomijnguyen/agent-coordination-toolkit),
 an installable skill for running future multi-agent repository sessions.
 
 The skill creates bounded assignments, project-specific notes, append-only
@@ -180,14 +182,14 @@ diagrams, and technical notes for every project touched by the work. One
 architecture lead reviews the combined evidence before handling authorized
 commits, versioning, and pushes.
 
-[View the source](https://github.com/naomijnguyen/bootwitch-agents) ·
-[Download v0.2.0](https://github.com/naomijnguyen/bootwitch-agents/releases/tag/v0.2.0)
+[View the source](https://github.com/naomijnguyen/agent-coordination-toolkit) ·
+[Download v0.2.0](https://github.com/naomijnguyen/agent-coordination-toolkit/releases/tag/v0.2.0)
 
 ## Next pass
 
 The two repair waves are complete for the local beta contract. The original
 broken fixture remains reproducible at
-[`1884f4d`](https://github.com/naomijnguyen/doctor-repo-repair/tree/1884f4d),
+[`1884f4d`](https://github.com/naomijnguyen/multi-agent-repo-repair/tree/1884f4d),
 while the default branch remains runnable and repaired.
 
 Explicitly deferred work includes retry idempotency after an unknown
